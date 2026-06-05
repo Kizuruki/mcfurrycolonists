@@ -1,0 +1,1130 @@
+{
+  "models": [
+    {
+      "invertAxis": "xy",
+      "part": "right_arm",
+      "id": "right_arm",
+      "attach": false,
+      "translate": [
+        -5.0,
+        -22.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            40,
+            16
+          ],
+          "coordinates": [
+            4.0,
+            12.0,
+            -2.0,
+            3.0,
+            12.0,
+            4.0
+          ]
+        },
+        {
+          "textureOffset": [
+            40,
+            32
+          ],
+          "sizeAdd": 0.25,
+          "coordinates": [
+            4.0,
+            12.0,
+            -2.0,
+            3.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "torch2_r1",
+      "id": "torch2_r1",
+      "attach": false,
+      "translate": [
+        -4.9,
+        -19.8,
+        -4.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            107,
+            39
+          ],
+          "sizeAdd": -0.2,
+          "coordinates": [
+            4.4,
+            16.099998,
+            4.1,
+            1.0,
+            6.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "crystalRight",
+      "id": "crystalRight",
+      "attach": false,
+      "translate": [
+        0.0,
+        -22.7,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            91,
+            2
+          ],
+          "sizeAdd": -0.2,
+          "coordinates": [
+            1.0,
+            26.7,
+            -4.8,
+            2.0,
+            2.0,
+            1.0
+          ]
+        },
+        {
+          "textureOffset": [
+            91,
+            0
+          ],
+          "sizeAdd": -0.2,
+          "coordinates": [
+            1.0,
+            28.300001,
+            -4.8,
+            2.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "textureOffset": [
+            97,
+            1
+          ],
+          "sizeAdd": -0.2,
+          "coordinates": [
+            0.39999998,
+            26.2,
+            -4.8,
+            1.0,
+            3.0,
+            1.0
+          ]
+        },
+        {
+          "textureOffset": [
+            87,
+            1
+          ],
+          "sizeAdd": -0.2,
+          "coordinates": [
+            2.6,
+            26.2,
+            -4.8,
+            1.0,
+            3.0,
+            1.0
+          ]
+        },
+        {
+          "textureOffset": [
+            91,
+            5
+          ],
+          "sizeAdd": -0.2,
+          "coordinates": [
+            1.0,
+            26.1,
+            -4.8,
+            2.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "stone3_r1",
+      "id": "stone3_r1",
+      "attach": false,
+      "translate": [
+        -1.8,
+        -22.0,
+        -4.5
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            116,
+            21
+          ],
+          "sizeAdd": -0.4,
+          "coordinates": [
+            0.29999995,
+            20.5,
+            3.2,
+            3.0,
+            3.0,
+            3.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "HairExtension",
+      "id": "HairExtension",
+      "attach": false,
+      "translate": [
+        0.0,
+        -23.0,
+        0.0
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "stone1_r1",
+      "id": "stone1_r1",
+      "attach": false,
+      "translate": [
+        2.2,
+        -21.8,
+        -4.5
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            116,
+            15
+          ],
+          "sizeAdd": -0.3,
+          "coordinates": [
+            -4.0,
+            20.3,
+            3.5,
+            3.0,
+            3.0,
+            3.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "shovel",
+      "id": "shovel",
+      "attach": false,
+      "translate": [
+        -4.6,
+        -20.075,
+        -6.8949995
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            124,
+            31
+          ],
+          "sizeAdd": -0.1,
+          "coordinates": [
+            4.1,
+            18.900002,
+            6.3999996,
+            1.0,
+            6.0,
+            1.0
+          ]
+        },
+        {
+          "textureOffset": [
+            120,
+            27
+          ],
+          "sizeAdd": -0.11,
+          "coordinates": [
+            4.1,
+            23.900002,
+            5.3999996,
+            1.0,
+            1.0,
+            3.0
+          ]
+        },
+        {
+          "textureOffset": [
+            116,
+            32
+          ],
+          "coordinates": [
+            4.1,
+            16.5,
+            5.3999996,
+            1.0,
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "textureOffset": [
+            114,
+            29
+          ],
+          "coordinates": [
+            4.1,
+            15.500001,
+            5.8799996,
+            1.0,
+            0.99999976,
+            2.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "crystalLeft",
+      "id": "crystalLeft",
+      "attach": false,
+      "translate": [
+        4.0,
+        -22.7,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            111,
+            2
+          ],
+          "sizeAdd": -0.2,
+          "coordinates": [
+            -3.0,
+            26.7,
+            -4.8,
+            2.0,
+            2.0,
+            1.0
+          ]
+        },
+        {
+          "textureOffset": [
+            111,
+            0
+          ],
+          "sizeAdd": -0.2,
+          "coordinates": [
+            -3.0,
+            28.300001,
+            -4.8,
+            2.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "textureOffset": [
+            117,
+            1
+          ],
+          "sizeAdd": -0.2,
+          "coordinates": [
+            -3.6,
+            26.2,
+            -4.8,
+            1.0,
+            3.0,
+            1.0
+          ]
+        },
+        {
+          "textureOffset": [
+            107,
+            1
+          ],
+          "sizeAdd": -0.2,
+          "coordinates": [
+            -1.4000001,
+            26.2,
+            -4.8,
+            1.0,
+            3.0,
+            1.0
+          ]
+        },
+        {
+          "textureOffset": [
+            111,
+            5
+          ],
+          "sizeAdd": -0.2,
+          "coordinates": [
+            -3.0,
+            26.1,
+            -4.8,
+            2.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "body",
+      "id": "body",
+      "attach": false,
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            16,
+            16
+          ],
+          "coordinates": [
+            -4.0,
+            12.0,
+            -2.0,
+            8.0,
+            12.0,
+            4.0
+          ]
+        },
+        {
+          "textureOffset": [
+            16,
+            32
+          ],
+          "sizeAdd": 0.25,
+          "coordinates": [
+            -4.0,
+            12.0,
+            -2.0,
+            8.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "glasses",
+      "id": "glasses",
+      "attach": false,
+      "translate": [
+        0.0,
+        -24.2,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            98,
+            6
+          ],
+          "sizeAdd": 0.05,
+          "coordinates": [
+            3.0,
+            27.2,
+            -4.01,
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "textureOffset": [
+            108,
+            6
+          ],
+          "sizeAdd": 0.05,
+          "coordinates": [
+            -4.0,
+            27.2,
+            -4.01,
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "textureOffset": [
+            104,
+            0
+          ],
+          "sizeAdd": 0.05,
+          "coordinates": [
+            -4.01,
+            27.2,
+            -4.0,
+            0.0,
+            1.0,
+            8.0
+          ]
+        },
+        {
+          "textureOffset": [
+            88,
+            0
+          ],
+          "sizeAdd": 0.05,
+          "coordinates": [
+            4.01,
+            27.2,
+            -4.0,
+            0.0,
+            1.0,
+            8.0
+          ]
+        },
+        {
+          "textureOffset": [
+            96,
+            9
+          ],
+          "sizeAdd": 0.05,
+          "coordinates": [
+            -4.0,
+            27.2,
+            4.01,
+            8.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "textureOffset": [
+            101,
+            2
+          ],
+          "sizeAdd": -0.21,
+          "coordinates": [
+            -1.0,
+            27.300001,
+            -4.8,
+            2.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "head",
+      "id": "head",
+      "attach": false,
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            0,
+            0
+          ],
+          "coordinates": [
+            -4.0,
+            24.0,
+            -4.0,
+            8.0,
+            8.0,
+            8.0
+          ]
+        },
+        {
+          "textureOffset": [
+            32,
+            0
+          ],
+          "sizeAdd": 0.5,
+          "coordinates": [
+            -4.0,
+            24.0,
+            -4.0,
+            8.0,
+            8.0,
+            8.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "left_arm",
+      "id": "left_arm",
+      "attach": false,
+      "translate": [
+        5.0,
+        -22.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            32,
+            48
+          ],
+          "coordinates": [
+            -7.0,
+            12.0,
+            -2.0,
+            3.0,
+            12.0,
+            4.0
+          ]
+        },
+        {
+          "textureOffset": [
+            48,
+            48
+          ],
+          "sizeAdd": 0.25,
+          "coordinates": [
+            -7.0,
+            12.0,
+            -2.0,
+            3.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "right_leg",
+      "id": "right_leg",
+      "attach": false,
+      "translate": [
+        -1.9,
+        -12.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            0,
+            16
+          ],
+          "coordinates": [
+            -0.100000024,
+            0.0,
+            -2.0,
+            4.0,
+            12.0,
+            4.0
+          ]
+        },
+        {
+          "textureOffset": [
+            0,
+            32
+          ],
+          "sizeAdd": 0.25,
+          "coordinates": [
+            -0.100000024,
+            0.0,
+            -2.0,
+            4.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "pick",
+      "id": "pick",
+      "attach": false,
+      "translate": [
+        4.5,
+        -20.225,
+        -7.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            110,
+            32
+          ],
+          "sizeAdd": -0.1,
+          "coordinates": [
+            -5.0,
+            15.5,
+            6.5,
+            1.0,
+            7.0,
+            1.0
+          ]
+        },
+        {
+          "textureOffset": [
+            102,
+            30
+          ],
+          "coordinates": [
+            -7.0,
+            20.800001,
+            6.5,
+            5.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "textureOffset": [
+            106,
+            32
+          ],
+          "coordinates": [
+            -8.0,
+            19.800001,
+            6.5,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "textureOffset": [
+            106,
+            34
+          ],
+          "coordinates": [
+            -2.0,
+            19.800001,
+            6.5,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "root",
+      "id": "root",
+      "attach": false,
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "stone5_r1",
+      "id": "stone5_r1",
+      "attach": false,
+      "translate": [
+        -2.6,
+        -22.0,
+        -3.8
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            116,
+            9
+          ],
+          "sizeAdd": -0.7,
+          "coordinates": [
+            1.3999999,
+            20.5,
+            2.1999998,
+            3.0,
+            3.0,
+            3.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "hat",
+      "id": "hat",
+      "attach": false,
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            32,
+            0
+          ],
+          "sizeAdd": 0.5,
+          "coordinates": [
+            -4.0,
+            24.0,
+            -4.0,
+            8.0,
+            8.0,
+            8.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "torches",
+      "id": "torches",
+      "attach": false,
+      "translate": [
+        -4.9,
+        -19.8,
+        -4.0
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "ponyTailTip_r1",
+      "id": "ponyTailTip_r1",
+      "attach": false,
+      "translate": [
+        -0.5,
+        -25.0,
+        -4.8
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            88,
+            55
+          ],
+          "sizeAdd": 0.1,
+          "coordinates": [
+            -0.5,
+            20.0,
+            4.8,
+            1.0,
+            5.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "ponytailBase_r1",
+      "id": "ponytailBase_r1",
+      "attach": false,
+      "translate": [
+        -1.0,
+        -28.0,
+        -2.0000002
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            86,
+            48
+          ],
+          "coordinates": [
+            -1.0,
+            23.0,
+            2.0000002,
+            2.0,
+            5.0,
+            2.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "left_leg",
+      "id": "left_leg",
+      "attach": false,
+      "translate": [
+        1.9,
+        -12.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            16,
+            48
+          ],
+          "coordinates": [
+            -3.9,
+            0.0,
+            -2.0,
+            4.0,
+            12.0,
+            4.0
+          ]
+        },
+        {
+          "textureOffset": [
+            0,
+            48
+          ],
+          "sizeAdd": 0.25,
+          "coordinates": [
+            -3.9,
+            0.0,
+            -2.0,
+            4.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "torch1_r1",
+      "id": "torch1_r1",
+      "attach": false,
+      "translate": [
+        -4.9,
+        -19.8,
+        -4.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            103,
+            39
+          ],
+          "sizeAdd": -0.2,
+          "coordinates": [
+            4.4,
+            16.8,
+            3.5,
+            1.0,
+            6.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "lid_r1",
+      "id": "lid_r1",
+      "attach": false,
+      "translate": [
+        0.0,
+        -21.1,
+        -2.9
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            104,
+            46
+          ],
+          "sizeAdd": 0.4,
+          "coordinates": [
+            -4.0,
+            21.300001,
+            2.4,
+            8.0,
+            2.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "backpack",
+      "id": "backpack",
+      "attach": false,
+      "translate": [
+        0.0,
+        -19.0,
+        -2.3
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            104,
+            52
+          ],
+          "sizeAdd": 0.3,
+          "coordinates": [
+            -4.0,
+            13.7,
+            2.3,
+            8.0,
+            8.0,
+            4.0
+          ]
+        },
+        {
+          "textureOffset": [
+            102,
+            32
+          ],
+          "coordinates": [
+            -1.0,
+            15.1,
+            6.7,
+            2.0,
+            6.0,
+            0.0
+          ]
+        },
+        {
+          "textureOffset": [
+            120,
+            38
+          ],
+          "coordinates": [
+            3.4,
+            14.6,
+            3.3,
+            2.0,
+            6.0,
+            2.0
+          ]
+        },
+        {
+          "textureOffset": [
+            112,
+            38
+          ],
+          "coordinates": [
+            -5.4,
+            14.6,
+            3.3,
+            2.0,
+            6.0,
+            2.0
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "stones",
+      "id": "stones",
+      "attach": false,
+      "translate": [
+        0.0,
+        -19.0,
+        -2.3
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            104,
+            15
+          ],
+          "sizeAdd": -0.6,
+          "coordinates": [
+            -2.7,
+            20.5,
+            2.7,
+            3.0,
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "textureOffset": [
+            104,
+            21
+          ],
+          "sizeAdd": -0.6,
+          "coordinates": [
+            -1.3,
+            20.2,
+            3.5,
+            3.0,
+            3.0,
+            2.9999998
+          ]
+        }
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "Ponytail",
+      "id": "Ponytail",
+      "attach": false,
+      "translate": [
+        0.0,
+        -28.5403,
+        -4.0061
+      ]
+    },
+    {
+      "invertAxis": "xy",
+      "part": "breast",
+      "id": "breast",
+      "attach": false,
+      "translate": [
+        -1.0,
+        -21.0,
+        -4.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            64,
+            49
+          ],
+          "coordinates": [
+            -4.0,
+            16.106201,
+            -1.7160001,
+            8.0,
+            2.9999998,
+            3.0
+          ]
+        },
+        {
+          "textureOffset": [
+            64,
+            55
+          ],
+          "sizeAdd": 0.25,
+          "coordinates": [
+            -4.0,
+            16.106201,
+            -1.7160001,
+            8.0,
+            2.9999998,
+            3.0
+          ]
+        }
+      ]
+    }
+  ],
+  "textureSize": [
+    128,
+    64
+  ]
+}
