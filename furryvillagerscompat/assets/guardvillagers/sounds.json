@@ -1,0 +1,50 @@
+{
+ "entity.guard.ambient": {
+        "replace": true,
+        "sounds": [
+            {"name": "voices:entity/villager/ambient/idle1", "volume": 0.5},
+            {"name": "voices:entity/villager/ambient/idle2", "volume": 0.5},
+            {"name": "voices:entity/villager/ambient/idle4", "volume": 0.5},
+            {"name": "voices:entity/villager/ambient/idle5", "volume": 0.5},
+            {"name": "voices:entity/villager/ambient/idle6", "volume": 0.5},
+            {"name": "voices:entity/villager/ambient/idle7", "volume": 0.5},
+            {"name": "voices:entity/villager/ambient/idle8", "volume": 0.5}
+        ],
+        "subtitle": "subtitles.entity.guard.ambient"
+    },
+ "entity.guard.death": {
+        "replace": true,
+        "sounds": [
+            {"name": "voices:entity/villager/death/death", "volume": 0.5}
+        ],
+        "subtitle": "subtitles.entity.guard.death"
+    },
+ "entity.guard.hurt": {
+        "replace": true,
+        "sounds": [
+            {"name": "voices:entity/villager/hurt/hurt1", "volume": 0.5},
+            {"name": "voices:entity/villager/hurt/hurt2", "volume": 0.5},
+            {"name": "voices:entity/villager/hurt/hurt3", "volume": 0.5},
+            {"name": "voices:entity/villager/hurt/hurt4", "volume": 0.5}
+        ],
+        "subtitle": "subtitles.entity.guard.hurt"
+    },
+ "entity.guard.no": {
+        "replace": true,
+        "sounds": [
+            {"name": "voices:entity/villager/no/deny1", "volume": 0.5},
+            {"name": "voices:entity/villager/no/deny2", "volume": 0.5},
+            {"name": "voices:entity/villager/no/deny3", "volume": 0.5}
+        ],
+        "subtitle": "subtitles.entity.guard.no"
+    },
+ "entity.guard.yes": {
+        "replace": true,
+        "sounds": [
+            {"name": "voices:entity/villager/yes/accept1", "volume": 0.5},
+            {"name": "voices:entity/villager/yes/accept2", "volume": 0.5},
+            {"name": "voices:entity/villager/yes/accept3", "volume": 0.5}
+        ],
+        "subtitle": "subtitles.entity.guard.yes"
+    }
+}

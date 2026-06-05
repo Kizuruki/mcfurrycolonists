@@ -1,0 +1,132 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [128, 128],
+	"texture": "guardvillagers:textures/entity/guard/guard_armor.png",
+	"models": [
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, -23, 0],
+			"scale": 1
+		},
+		{
+			"part": "right_arm",
+			"id": "right_arm",
+			"invertAxis": "xy",
+			"translate": [-5, -22, 0],
+			"scale": 1
+		},
+		{
+			"part": "left_leg",
+			"id": "left_leg",
+			"invertAxis": "xy",
+			"translate": [1.9, -12, 0],
+			"scale": 1
+		},
+		{
+			"part": "left_arm",
+			"id": "left_arm",
+			"invertAxis": "xy",
+			"translate": [5, -22, 0],
+			"scale": 1
+		},
+		{
+			"part": "right_leg",
+			"id": "right_leg",
+			"invertAxis": "xy",
+			"translate": [-1.9, -12, 0],
+			"scale": 1
+		},
+		{
+			"part": "root",
+			"id": "root",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"scale": 1
+		},
+		{
+			"part": "hat",
+			"id": "hat",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"scale": 1
+		},
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"scale": 1,
+			"submodels": [
+				{
+					"id": "_body",
+					"invertAxis": "xy",
+					"translate": [0, 9.5, 0],
+					"submodels": [
+						{
+							"id": "_head",
+							"invertAxis": "xy",
+							"translate": [0, 5.5, 0],
+							"submodels": [
+								{
+									"id": "_headwear",
+									"invertAxis": "xy",
+									"translate": [0, 0, 0],
+									"boxes": [
+										{"coordinates": [-8, 0, -5, 16, 13, 10], "textureOffset": [0, 70], "sizeAdd": 0.5}
+									]
+								}
+							]
+						},
+						{
+							"id": "_bodywear",
+							"invertAxis": "xy",
+							"translate": [0, 0, 0],
+							"boxes": [
+								{"coordinates": [-5, -5.5, -3, 10, 11, 6], "textureOffset": [0, 93], "sizeAdd": 0.5}
+							]
+						},
+						{
+							"id": "_right_arm",
+							"invertAxis": "xy",
+							"translate": [4, 3.5, 0],
+							"rotate": [0, 0, -67.5],
+							"boxes": [
+								{"coordinates": [-1, -1.5, -1.5, 9, 3, 3], "textureOffset": [46, 110], "sizeAdd": 0.5}
+							]
+						},
+						{
+							"id": "_left_arm",
+							"invertAxis": "xy",
+							"translate": [-4, 3.5, 0],
+							"rotate": [0, 0, 67.5],
+							"boxes": [
+								{"coordinates": [-8, -1.5, -1.5, 9, 3, 3], "textureOffset": [46, 116], "sizeAdd": 0.5}
+							]
+						}
+					]
+				}
+			],
+			"animations": [
+				{
+					"_body.rx": "body.rx",
+					"_body.ry": "body.ry",
+					"_body.rz": "body.rz",
+					"_head.rx": "head.rx",
+					"_head.ry": "head.ry",
+					"_head.rz": "head.rz",
+					"right_arm.ty": "8",
+					"left_arm.ty": "8",
+					"left_arm.tz": "2",
+					"_right_arm.ry": "right_arm.rx",
+					"_right_arm.rx": "right_arm.ry",
+					"_right_arm.rz": "right_arm.rz+torad(-67.5)",
+					"_left_arm.ry": "-left_arm.rx",
+					"_left_arm.rx": "left_arm.ry",
+					"_left_arm.rz": "left_arm.rz+torad(67.5)"
+				}
+			]
+		}
+	]
+}
